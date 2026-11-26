@@ -13,4 +13,7 @@ allow hal_power_default {
 
 allow hal_power_default proc:file r_file_perms;
 
+# sched_boost (libperfmgr SchedBoost node)
+allow hal_power_default proc_sched:file rw_file_perms;
+
 allow hal_power_default vendor_sysfs_devfreq:dir r_dir_perms;
