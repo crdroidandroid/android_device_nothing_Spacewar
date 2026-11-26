@@ -1,0 +1,7 @@
+# TEE/qseecomd tries to unlink its own leftovers from the vendor
+# partition during DRM provisioning.  The unlink always fails and is
+# harmless, but it is logged on every boot and feeds the audit
+# rate-limit storm:
+#   avc: denied { unlink } for name="BMatrix.so" scontext=u:r:tee:s0
+#     tcontext=u:object_r:mnt_vendor_file:s0
+dontaudit tee mnt_vendor_file:file unlink;
