@@ -312,11 +312,8 @@ vendor/lib64/vendor.qti.hardware.bluetooth_sar@1.1.so
 # Camera App - Stock
 system/etc/permissions/privapp-permissions-NTCamera.xml
 system/etc/sysconfig/nothing-hiddenapi-package-allowlist.xml
-system/lib64/libnelib.so
 system_ext/etc/permissions/com.nothing.feature.xml
 system_ext/etc/permissions/gallery-google-lens-permissions.xml
-system_ext/etc/permissions/privapp-permissions-NothingExperience.xml
-system_ext/priv-app/NothingExperience/NothingExperience.apk
 vendor/system/priv-app/NTCamera/NTCamera.apk:system/priv-app/NTCamera/NTCamera.apk;OVERRIDES=Camera2,GoogleCameraGo
 
 # Camera

@@ -27,7 +27,6 @@ $(call inherit-product, device/nothing/Spacewar/packages/apps/GameBar/gamebar.mk
 PRODUCT_COPY_FILES += \
     vendor/nothing/camera/proprietary/system/etc/permissions/privapp-permissions-NTCamera.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/privapp-permissions-NTCamera.xml \
     vendor/nothing/camera/proprietary/system/etc/permissions/NTCamera-google-permissions.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/NTCamera-google-permissions.xml \
-    vendor/nothing/camera/proprietary/system/etc/permissions/privapp-permissions-NothingExperience.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/privapp-permissions-NothingExperience.xml \
     vendor/nothing/Spacewar/proprietary/vendor/etc/camera/vidhance_calibration:$(TARGET_COPY_OUT_VENDOR)/etc/camera/vidhance_calibration \
     vendor/nothing/Spacewar/proprietary/vendor/etc/camera/camera_feature.xml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/camera_feature.xml \
     vendor/nothing/Spacewar/proprietary/vendor/etc/camera/camera_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/camera_config.xml
