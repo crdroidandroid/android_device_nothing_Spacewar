@@ -289,6 +289,7 @@ PRODUCT_PACKAGES += \
     fstab.default.vendor_ramdisk \
     init.class_main.sh \
     init.kernel.post_boot.sh \
+    init.Spacewar.camera.rc \
     init.Spacewar.perf.rc \
     init.Spacewar.rc \
     init.qcom.post_boot.sh \

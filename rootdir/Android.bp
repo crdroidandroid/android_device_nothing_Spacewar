@@ -73,6 +73,13 @@ prebuilt_etc {
 }
 
 prebuilt_etc {
+    name: "init.Spacewar.camera.rc",
+    src: "etc/init.Spacewar.camera.rc",
+    sub_dir: "init",
+    vendor: true,
+}
+
+prebuilt_etc {
     name: "init.Spacewar.perf.rc",
     src: "etc/init.Spacewar.perf.rc",
     sub_dir: "init",
