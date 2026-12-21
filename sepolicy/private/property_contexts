@@ -7,6 +7,9 @@ vendor.arcsoft.                             u:object_r:exported_system_prop:s0
 vendor.camera.running                       u:object_r:exported_system_prop:s0
 vendor.flash_ratio                          u:object_r:exported_system_prop:s0
 
+# Audio
+ro.audio.resampler.psd.                   u:object_r:audio_config_prop:s0
+
 # Fingerprint
 persist.vendor.overlay.fp_model             u:object_r:system_fingerprint_prop:s0
 persist.vendor.overlay.fp_serial            u:object_r:system_fingerprint_prop:s0
