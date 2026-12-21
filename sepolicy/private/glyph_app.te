@@ -11,6 +11,7 @@ allow glyph_app {
   autofill_service
   batteryproperties_service
   batterystats_service
+  bluetooth_manager_service
   content_capture_service
   game_service
   gpu_service
