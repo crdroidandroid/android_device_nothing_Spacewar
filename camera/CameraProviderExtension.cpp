@@ -57,6 +57,10 @@ int32_t getTorchMaxStrengthLevelExt() {
 }
 
 int32_t getTorchStrengthLevelExt() {
+    // The level goes back to the default when the torch is off.
+    if (get(TOGGLE_SWITCH, 0) == 0)
+        return getTorchDefaultStrengthLevelExt();
+
     // We write same value in the both LEDs,
     // so get from one.
     auto node = kTorchLedPaths[0] + "/" + TORCH_BRIGHTNESS;
@@ -65,12 +69,15 @@ int32_t getTorchStrengthLevelExt() {
 
 void setTorchStrengthLevelExt(int32_t torchStrength, bool enabled) {
     set(TOGGLE_SWITCH, 0);
+    // A level written now would limit the next camera flash.
+    if (!enabled)
+        return;
+
     for (auto& path : kTorchLedPaths) {
         auto node = path + "/" + TORCH_BRIGHTNESS;
         set(node, torchStrength);
     }
-    if (enabled)
-        set(TOGGLE_SWITCH, 255);
+    set(TOGGLE_SWITCH, 255);
 }
 
 void setTorchModeExt(bool enabled) {
