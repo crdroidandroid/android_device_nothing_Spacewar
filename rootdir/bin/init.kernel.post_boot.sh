@@ -191,6 +191,7 @@ done
 
 # ---- Sleep ----
 
+echo N > /sys/module/lpm_levels/parameters/sleep_disabled
 echo deep > /sys/power/mem_sleep
 
 # ---- Memory ----
