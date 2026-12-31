@@ -233,7 +233,7 @@ configure_read_ahead_kb_values() {
 configure_zram_parameters
 configure_read_ahead_kb_values
 
-echo 60 > /proc/sys/vm/swappiness
+echo 100 > /proc/sys/vm/swappiness
 echo 1  > /proc/sys/vm/watermark_scale_factor
 
 MemTotalStr=$(cat /proc/meminfo | grep MemTotal)
