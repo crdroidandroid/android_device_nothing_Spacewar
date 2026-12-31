@@ -209,7 +209,7 @@ configure_zram_parameters() {
     fi
     [ $zRamSizeMB -gt 2048 ] && let zRamSizeMB=2048
 
-    echo lz4kd > /sys/block/zram0/comp_algorithm
+    echo lz4 > /sys/block/zram0/comp_algorithm
 
     if [ -f /sys/block/zram0/disksize ]; then
         [ -f /sys/block/zram0/use_dedup ] && echo 1 > /sys/block/zram0/use_dedup
