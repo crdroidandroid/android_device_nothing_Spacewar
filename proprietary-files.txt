@@ -108,7 +108,7 @@ vendor/lib64/libadiertac.so
 vendor/lib64/libaudcal.so
 
 # Audio amplifier
-vendor/firmware/tfa98xx.cnt
+vendor/firmware/tfa98xx.cnt|c7d594f784d3a06204fda0a423038cc7e7840f00
 
 # Audio configs
 vendor/etc/audio/sku_yupik/audio_io_policy.conf
