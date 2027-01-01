@@ -115,6 +115,9 @@ DEVICE_MANIFEST_FILE += \
     $(DEVICE_PATH)/configs/vintf/manifest.xml \
     $(DEVICE_PATH)/configs/vintf/c2_manifest_vendor.xml
 
+# Dolby
+include hardware/dolby/hidl/BoardConfigDolby.mk
+
 # Metadata
 BOARD_USES_METADATA_PARTITION := true
 

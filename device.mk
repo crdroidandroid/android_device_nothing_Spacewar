@@ -246,10 +246,7 @@ PRODUCT_PACKAGES += \
 $(call soong_config_set,surfaceflinger,frame_rate_category_min,120)
 
 # Dolby
-$(call inherit-product, hardware/nothing/dolby/dolby.mk)
-
-PRODUCT_PACKAGES += \
-    LunarisDolby
+$(call inherit-product, hardware/dolby/hidl/hidl.mk)
 
 # Display
 PRODUCT_COPY_FILES += \

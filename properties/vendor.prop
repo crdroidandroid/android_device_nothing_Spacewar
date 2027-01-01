@@ -204,7 +204,11 @@ debug.hwui.skia_atrace_enabled=false
 ro.incremental.enable=yes
 
 # Media
+debug.c2.use_dmabufheaps=1
 debug.stagefright.c2inputsurface=-1
+vendor.audio.c2.preferred=true
+vendor.qc2audio.per_frame.flac.dec.enabled=true
+vendor.qc2audio.suspend.enabled=true
 debug.sdm.support_writeback=0
 
 # Netflix
